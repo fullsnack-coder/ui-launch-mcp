@@ -101,3 +101,14 @@ Los ejemplos se validan como TypeScript y los iconos como imports individuales y
 nombrados de categoría. Esto no sustituye la ejecución nativa de una app ni afirma
 soporte de Expo/web. El servidor se limita deliberadamente a la release publicada;
 para incorporar cambios futuros hay que regenerar, revisar y probar el snapshot.
+
+## Actualización publicada 3.1.1
+
+La referencia actual se regeneró desde npm 3.1.1 tras el dry-run y la publicación
+por GitHub Actions con Trusted Publishing. Ahora incluye las correcciones de
+contraste, los contratos directos de accesibilidad del checkbox y dos ejemplos
+suplementarios nuevos: CheckboxAccessibility y RangeSliderMinimum.
+Se verifican 80 ejemplos, 295 filas documentadas y 93 imports de iconos; las 14
+pruebas del servidor stdio pasan, incluida la consulta de las nuevas props.
+`data:check` reproduce el snapshot sin diferencias. Las secciones anteriores
+registran la revisión inicial de 3.1.0 y conservan sus resultados históricos.

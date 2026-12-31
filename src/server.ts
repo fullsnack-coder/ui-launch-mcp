@@ -100,12 +100,12 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
       name: "uilaunch-mcp",
       version: "1.0.0",
       description:
-        "Published UI Launch Native 3.1.0 APIs and verified documentation.",
+        "Published UI Launch Native 3.1.1 APIs and verified documentation.",
     },
     {
       maxToolInputElements: 100,
       instructions:
-        "Target @manueldev25/ui-launch-native@3.1.0. Discover names before requesting APIs; prefer granular imports. Get examples and installation before composing code. This read-only offline snapshot excludes unreleased library changes. Do not infer undocumented props or Expo/web support.",
+        "Target @manueldev25/ui-launch-native@3.1.1. Discover names before requesting APIs; prefer granular imports. Get examples and installation before composing code. This read-only offline snapshot excludes unreleased library changes. Do not infer undocumented props or Expo/web support.",
     },
   );
 
@@ -142,7 +142,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "get-component-list",
     {
       description:
-        "Discover supported UI Launch 3.1.0 components, compound members and granular imports. Filter by category/name; paginate without loading prop tables or examples.",
+        "Discover supported UI Launch 3.1.1 components, compound members and granular imports. Filter by category/name; paginate without loading prop tables or examples.",
       inputSchema: z
         .object({
           query: query.default(""),
@@ -176,7 +176,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "get-component-info",
     {
       description:
-        "Read an authoritative API from npm 3.1.0 declarations. Default: library-specific props, with required flags and source types. Request includeInherited for native/style props, or prop for one exact prop. Returns documentation/example references instead of flooding context.",
+        "Read an authoritative API from npm 3.1.1 declarations. Default: library-specific props, with required flags and source types. Request includeInherited for native/style props, or prop for one exact prop. Returns documentation/example references instead of flooding context.",
       inputSchema: z
         .object({
           componentName,
@@ -239,7 +239,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "get-component-examples",
     {
       description:
-        "Retrieve one original TypeScript example checked against npm 3.1.0, with its MDX source. Compound components may share a composition example. This retrieves verified code; it does not execute or synthesize code.",
+        "Retrieve one original TypeScript example checked against npm 3.1.1, with its MDX source. Compound components may share a composition example. This retrieves verified code; it does not execute or synthesize code.",
       inputSchema: z
         .object({
           componentName,
@@ -412,7 +412,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "get-icons",
     {
       description:
-        "Discover the 3.1.0 published icons by name/category with both individual imports and category-index named imports. Does not assume tree shaking or promise a bundle size.",
+        "Discover the 3.1.1 published icons by name/category with both individual imports and category-index named imports. Does not assume tree shaking or promise a bundle size.",
       inputSchema: z
         .object({
           query: query.default(""),
@@ -450,7 +450,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "uilaunch://package",
     {
       description:
-        "Exact npm 3.1.0 manifest exports, peers, theme colors and provenance.",
+        "Exact npm 3.1.1 manifest exports, peers, theme colors and provenance.",
       mimeType: "application/json",
     },
     (uri) => ({
@@ -526,7 +526,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
     "compose-ui",
     {
       description:
-        "Prepare a UI Launch 3.1.0 composition task with a verified component contract, example and theme instructions. The host model writes the code; the server does not call a model.",
+        "Prepare a UI Launch 3.1.1 composition task with a verified component contract, example and theme instructions. The host model writes the code; the server does not call a model.",
       argsSchema: z
         .object({
           componentName,

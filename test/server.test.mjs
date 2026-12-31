@@ -55,10 +55,10 @@ test("discovers seven precise read-only tools with output schemas", async () => 
 test("reports public npm package, actual peers and exact source integrity", async () => {
   const p = await call("get-package-info");
   assert.equal(p.name, "@manueldev25/ui-launch-native");
-  assert.equal(p.version, "3.1.0");
+  assert.equal(p.version, "3.1.1");
   assert.ok(!("@shopify/restyle" in p.peerDependencies));
   assert.ok(p.provenance.npm.integrity.startsWith("sha512-"));
-  assert.equal(p.provenance.validatedExamples, 78);
+  assert.equal(p.provenance.validatedExamples, 80);
   assert.equal(p.provenance.validatedPropRows, 295);
 });
 
@@ -326,5 +326,36 @@ test("every catalog entry exposes its contract and at least one matching verifie
       JSON.stringify(info).length < 40000,
       `${component.name} default API is too verbose`,
     );
+  }
+});
+
+test("exposes direct checkbox accessibility and the published nonzero-minimum example", async () => {
+  for (const prop of [
+    "accessibilityLabel",
+    "accessibilityHint",
+    "accessibilityState",
+    "testID",
+  ]) {
+    const result = await call("get-component-info", {
+      componentName: "CheckboxWithLabel",
+      prop,
+    });
+    assert.equal(result.version, "3.1.1");
+    assert.equal(result.props[0].name, prop);
+  }
+  for (const [name, source] of [
+    ["CheckboxWithLabel", "CheckboxAccessibility"],
+    ["RangeSlider", "RangeSliderMinimum"],
+  ]) {
+    const component = catalog.components.find((item) => item.name === name);
+    const index = component.examples.findIndex((item) =>
+      item.source.includes(source),
+    );
+    assert.ok(index >= 0, `${source} must be discoverable`);
+    const result = await call("get-component-examples", {
+      componentName: name,
+      index,
+    });
+    assert.ok(result.example.source.includes(source));
   }
 });

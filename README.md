@@ -1,6 +1,6 @@
 # UI Launch Native MCP
 
-Servidor MCP local de consulta para **`@manueldev25/ui-launch-native@3.1.0`**.
+Servidor MCP local de consulta para **`@manueldev25/ui-launch-native@3.1.1`**.
 Permite descubrir componentes, consultar contratos publicados, recuperar ejemplos
 TypeScript verificados y preparar tareas de composición para un agente.
 
@@ -98,7 +98,7 @@ y no acceden a servicios externos. No se aceptan rutas ni URLs para leer archivo
 Los imports recomendados son `@manueldev25/ui-launch-native/Button`, `/ButtonSubmit`
 o `/ThemeProvider`. ChipGroup se importa desde `/Chip` y los subcomponentes de
 Tabs desde `/Tabs`. **OTPForm.Screen y OTPForm.Sheet** siguen usando
-`@manueldev25/ui-launch-native/system/templates/OTPForm`: npm 3.1.0 no publica
+`@manueldev25/ui-launch-native/system/templates/OTPForm`: npm 3.1.1 no publica
 un entrypoint corto `/OTPForm`.
 
 Los iconos admiten `/icons/functional/PlusFilled` y exports nombrados de
@@ -119,12 +119,24 @@ El prompt **`compose-ui`** recibe `componentName`, `goal` y `theme` (`original` 
 El modelo del cliente compone la respuesta; el servidor no fabrica código mediante
 heurísticas ni ejecuta solicitudes de generación.
 
+## Cambios de la referencia 3.1.1
+
+El snapshot incorpora los tipos y colores publicados con las correcciones de
+RangeSlider y CheckboxWithLabel. Para consultar las props directas heredadas de
+React Native, usa `get-component-info` con `componentName: "CheckboxWithLabel"`
+y `prop: "accessibilityLabel"` (también `accessibilityHint` o
+`accessibilityState`); `testID` identifica el control interactivo. El estado
+checked/disabled y el nombre accesible predeterminado se derivan del componente.
+Los ejemplos suplementarios `CheckboxAccessibility` y `RangeSliderMinimum`
+compilan contra el paquete publicado e incluyen accesibilidad directa y pasos
+anclados a un mínimo distinto de cero.
+
 ## Fuente de verdad y actualización
 
-El catálogo contiene **47 APIs**, **37 páginas**, **93 iconos** y **78 ejemplos**:
-71 proceden de MDX y siete son ejemplos mínimos mantenidos en `scripts/examples`.
-Los contratos se extraen de los `.d.ts` del tarball publicado de npm 3.1.0. Se
-verifican los 78 ejemplos, 93 imports individuales/de categoría de iconos y 295
+El catálogo contiene **47 APIs**, **37 páginas**, **93 iconos** y **80 ejemplos**:
+71 proceden de MDX y nueve son ejemplos mínimos mantenidos en `scripts/examples`.
+Los contratos se extraen de los `.d.ts` del tarball publicado de npm 3.1.1. Se
+verifican los 80 ejemplos, 93 imports individuales/de categoría de iconos y 295
 filas de tablas de props (existencia y obligatoriedad).
 
 ```sh
@@ -174,13 +186,13 @@ mantenidos; los datos generados y la configuración local quedan excluidos.
 
 ## Límites y decisiones
 
-- Esta referencia corresponde a **npm 3.1.0**, no al árbol local de la librería
-  con correcciones de contraste aún sin publicar.
+- Esta referencia corresponde a **npm 3.1.1**, no al árbol local de la librería
+  de desarrollo; incluye las correcciones de contraste y controles publicadas.
 - Los ejemplos asumen la instalación documentada: peers nativos, plugin de
   Worklets, fonts, GestureHandlerRootView, SafeAreaProvider y ThemeProvider propio.
   Restyle no es necesario. Safe-area-context forma parte del setup aunque no sea
   un peer directo del manifest de la librería.
-- La documentación conserva encabezados de contrato 3.0.0 compatibles con 3.1.0;
+- La documentación conserva encabezados de contrato 3.0.0 compatibles con 3.1.1;
   prevalecen los tipos publicados. No se infieren defaults runtime desde `.d.ts`.
 - OTPInput no tiene una página MDX dedicada. Su API se verifica en npm y su ejemplo
   específico está en `scripts/examples`; se enlaza OTPForm.Screen como composición.

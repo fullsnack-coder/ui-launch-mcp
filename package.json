@@ -1,7 +1,7 @@
 {
   "name": "uilaunch-mcp",
   "version": "1.0.0",
-  "description": "Offline MCP reference server for UI Launch Native 3.1.0: published APIs, granular imports and verified examples.",
+  "description": "Offline MCP reference server for UI Launch Native 3.1.1: published APIs, granular imports and verified examples.",
   "main": "dist/server.js",
   "scripts": {
     "dev": "tsx src/server.ts",

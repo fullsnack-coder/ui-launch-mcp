@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "package": {
     "name": "@manueldev25/ui-launch-native",
-    "version": "3.1.0",
+    "version": "3.1.1",
     "peerDependencies": {
       "@gorhom/bottom-sheet": "^5.2.14",
       "react": "^19.3.0",
@@ -365,7 +365,7 @@
         "LayerDisabledStrong": "#d8d9d5",
         "LayerTransparent": "transparent",
         "LayerErrorSubtle": "#fff1f2",
-        "LayerSuccess": "#16a34a",
+        "LayerSuccess": "#15803d",
         "LayerSuccessSubtle": "#f0fdf4",
         "LayerCaution": "#eab308",
         "LayerCautionSubtle": "#fefce8",
@@ -378,7 +378,7 @@
         "StrokePrimaryStrong": "#771912",
         "StrokeSecondary": "#011936",
         "StrokeTertiary": "#571c90",
-        "StrokeSubtle01": "#8a95a3",
+        "StrokeSubtle01": "#556578",
         "StrokeSubtle02": "#b0b8c1",
         "StrokeStrong": "#011936",
         "StrokeError": "#9f1239",
@@ -388,7 +388,7 @@
         "StrokeSuccess": "#166534",
         "ButtonNeutral": "#fafafa",
         "ButtonPrimary": "#d92d21",
-        "ButtonPrimaryHover": "#e1574d",
+        "ButtonPrimaryHover": "#c5291e",
         "ButtonSecondary": "#f3beba",
         "ButtonSecondaryHover": "#fbeae9",
         "ButtonSecondaryStrong": "#ee9e99",
@@ -420,19 +420,19 @@
         "TextDisabled01": "#818479",
         "TextDisabled02": "#818479",
         "TextDisableStrong": "#474943",
-        "TextPlaceholder": "#8a95a3",
+        "TextPlaceholder": "#556578",
         "TextSubtle": "#556578",
         "TextStrong": "#34475e",
         "TextError": "#be123c",
         "TextErrorStrong": "#9f1239",
         "TextSuccess": "#15803d",
         "TextSuccessStrong": "#166534",
-        "TextCaution": "#ca8a04",
+        "TextCaution": "#a16207",
         "TextCautionStrong": "#a16207",
         "TextGray": "#64748b",
         "BackgroundNeutralShadow": "#1111111A",
         "BackgroundPrimaryShadow": "#d92d211A",
-        "BackgroundOverlay": "#11111170"
+        "BackgroundOverlay": "#111111B3"
       },
       "atlantic": {
         "BackgroundNeutralSubtle": "#f7faff",
@@ -456,7 +456,7 @@
         "LayerDisabledStrong": "#cbd5e1",
         "LayerTransparent": "transparent",
         "LayerErrorSubtle": "#fff1f2",
-        "LayerSuccess": "#16a34a",
+        "LayerSuccess": "#15803d",
         "LayerSuccessSubtle": "#f0fdf4",
         "LayerCaution": "#eab308",
         "LayerCautionSubtle": "#fefce8",
@@ -469,7 +469,7 @@
         "StrokePrimaryStrong": "#1e40af",
         "StrokeSecondary": "#1e3a5f",
         "StrokeTertiary": "#4f46e5",
-        "StrokeSubtle01": "#b5c8df",
+        "StrokeSubtle01": "#526580",
         "StrokeSubtle02": "#cbd8ea",
         "StrokeStrong": "#1e3a5f",
         "StrokeError": "#9f1239",
@@ -518,12 +518,12 @@
         "TextErrorStrong": "#9f1239",
         "TextSuccess": "#15803d",
         "TextSuccessStrong": "#166534",
-        "TextCaution": "#ca8a04",
+        "TextCaution": "#a16207",
         "TextCautionStrong": "#a16207",
         "TextGray": "#64748b",
         "BackgroundNeutralShadow": "#16243a1A",
         "BackgroundPrimaryShadow": "#2563eb1A",
-        "BackgroundOverlay": "#16243a70"
+        "BackgroundOverlay": "#16243aB3"
       }
     }
   },
@@ -535,20 +535,20 @@
       "@types/react": "19.3.4"
     },
     "npm": {
-      "tarball": "https://registry.npmjs.org/@manueldev25/ui-launch-native/-/ui-launch-native-3.1.0.tgz",
-      "integrity": "sha512-m1MP/RgORHkEPfhdsZIHrBgvOSRd2fUzwd1bXGqJmkeOmfhfgRQRGh9oGsk042jv2FDimRHee79qAVWYWloxTA=="
+      "tarball": "https://registry.npmjs.org/@manueldev25/ui-launch-native/-/ui-launch-native-3.1.1.tgz",
+      "integrity": "sha512-X86UR50OaZIBdqjftioPXDTCQwc4TKp/rK73vbeqm+N1eNJv4Kc2l0gZw3ytacWUoXhkZZ0BEKgHFpN21j0RDQ=="
     },
     "docs": {
       "commit": "3f27d83c3462d1daeefb941cae20d78f6cb36688",
       "contentSha256": "1c8b066a6a04984a417ef2b8ccee88dc2069f408fbd2812e831fafbb1393982f"
     },
-    "validatedExamples": 78,
+    "validatedExamples": 80,
     "notes": [
-      "The published npm 3.1.0 declarations take precedence over documentation tables labelled 3.0.0; every stored TS/TSX/JSX example was typechecked against the published tarball.",
+      "The published npm 3.1.1 declarations take precedence over documentation tables labelled 3.0.0; every stored TS/TSX/JSX example was typechecked against the published tarball.",
       "93 individual icon imports and category named imports were also typechecked against the published tarball.",
-      "The local library contains unreleased contrast changes; they are intentionally excluded.",
+      "This snapshot includes the published range, checkbox accessibility and theme contrast fixes in npm 3.1.1.",
       "react-native-safe-area-context is required by the documented app setup although it is not a direct package peer; react-native-asset links the bundled fonts.",
-      "Some guides describe API contracts inherited from 3.0.0, compatible with 3.1.0. The old uilaunch.com deployment still references the previous scope; this snapshot uses the checked-out docs."
+      "Some guides describe API contracts inherited from 3.0.0, compatible with 3.1.1. This snapshot uses checked-out documentation and published package declarations."
     ]
   },
   "components": [
@@ -2189,12 +2189,47 @@
         "235625c8133a7f11",
         "216d8b7d4ca8cd5b",
         "cea141766127d0f7",
-        "c81916158ca18233",
-        "e74854986bd2b3c9"
+        "58e6529f49682dfe",
+        "91345b58f9043e5e",
+        "e3c89b05337f7ffc",
+        "3c9e3cd4638593f5",
+        "b2627ba3ac025d63",
+        "83770e10333bd90f",
+        "f3773fbcea953f89",
+        "41b851a91afc3e70",
+        "ce414ff96d09fad6",
+        "182a0fc39bef6395",
+        "88e92bcb2cdc0e8a",
+        "8e10a0c048f2d93d",
+        "8c381c814b3d1ef6",
+        "0d2efc841741959e",
+        "7f4327564914929c",
+        "446697bf32012410",
+        "7e8734de81cc1218",
+        "aa34b7b5ad54c6ab",
+        "eaa7fbd24eb214b2",
+        "5d440cd61bc5631a",
+        "711c61cb56ccea8f",
+        "5e7ec837b0fbda6b",
+        "4a4c6987af4cb81a",
+        "0bab5582d0df4751",
+        "4abce21be9c7def7",
+        "2811e7a2e960fd1c",
+        "7fe5274ba8a2832d",
+        "64d55a090044a71a",
+        "7907283a4e388844",
+        "15c9e59abe2d3e93",
+        "3f4c6b6b5dbe807b",
+        "6364d56f4ef6afed",
+        "e74854986bd2b3c9",
+        "2ecec552e60faf1e",
+        "d716c16be89cddcc",
+        "8b40fb9d08dfbced"
       ],
       "examples": [
         "content/docs/components/atoms/checkbox.mdx:20",
-        "content/docs/components/atoms/checkbox.mdx:26"
+        "content/docs/components/atoms/checkbox.mdx:26",
+        "scripts/examples/CheckboxAccessibility.tsx"
       ],
       "description": "Checkbox component of the UILaunch design system, how to import it and its usage.",
       "resourceUri": "uilaunch://components/Checkbox",
@@ -2214,11 +2249,46 @@
         "216d8b7d4ca8cd5b",
         "cea141766127d0f7",
         "2c1c127dd8f63d8b",
-        "c81916158ca18233"
+        "58e6529f49682dfe",
+        "91345b58f9043e5e",
+        "e3c89b05337f7ffc",
+        "3c9e3cd4638593f5",
+        "b2627ba3ac025d63",
+        "83770e10333bd90f",
+        "f3773fbcea953f89",
+        "41b851a91afc3e70",
+        "ce414ff96d09fad6",
+        "182a0fc39bef6395",
+        "88e92bcb2cdc0e8a",
+        "8e10a0c048f2d93d",
+        "8c381c814b3d1ef6",
+        "0d2efc841741959e",
+        "7f4327564914929c",
+        "446697bf32012410",
+        "7e8734de81cc1218",
+        "aa34b7b5ad54c6ab",
+        "eaa7fbd24eb214b2",
+        "5d440cd61bc5631a",
+        "711c61cb56ccea8f",
+        "5e7ec837b0fbda6b",
+        "4a4c6987af4cb81a",
+        "0bab5582d0df4751",
+        "4abce21be9c7def7",
+        "2811e7a2e960fd1c",
+        "7fe5274ba8a2832d",
+        "64d55a090044a71a",
+        "7907283a4e388844",
+        "15c9e59abe2d3e93",
+        "3f4c6b6b5dbe807b",
+        "6364d56f4ef6afed",
+        "2ecec552e60faf1e",
+        "d716c16be89cddcc",
+        "8b40fb9d08dfbced"
       ],
       "examples": [
         "content/docs/components/molecules/checkbox-with-label.mdx:23",
-        "content/docs/components/molecules/checkbox-with-label.mdx:28"
+        "content/docs/components/molecules/checkbox-with-label.mdx:28",
+        "scripts/examples/CheckboxAccessibility.tsx"
       ],
       "description": "Checkbox With Label",
       "resourceUri": "uilaunch://components/CheckboxWithLabel",
@@ -3363,12 +3433,13 @@
         "9661683626d1fcfb",
         "b112af67d11f004d",
         "137bba0e6c6c0988",
-        "8a99c1f37af98eda",
+        "b432735a6f656da7",
         "77af9f0b92af964a",
-        "28c0a703b8c97a43"
+        "a66a0ec8b151f2bc"
       ],
       "examples": [
-        "content/docs/components/molecules/rangeslider.mdx:33"
+        "content/docs/components/molecules/rangeslider.mdx:33",
+        "scripts/examples/RangeSliderMinimum.tsx"
       ],
       "description": "A range slider component for selecting a range of values.",
       "resourceUri": "uilaunch://components/RangeSlider",
@@ -10949,11 +11020,19 @@
       "inherited": false,
       "source": "system/atoms/Checkbox/Checkbox.types.d.ts"
     },
-    "c81916158ca18233": {
+    "58e6529f49682dfe": {
+      "name": "testID",
+      "type": "string",
+      "required": false,
+      "description": "Identifies the interactive checkbox itself in native UI tests.",
+      "inherited": false,
+      "source": "system/atoms/Checkbox/Checkbox.types.d.ts"
+    },
+    "91345b58f9043e5e": {
       "name": "wrapperProps",
       "type": "PressableProps",
       "required": false,
-      "description": "",
+      "description": "Optional layout and legacy pressable props; direct accessibility props take precedence.",
       "inherited": false,
       "source": "system/atoms/Checkbox/Checkbox.types.d.ts"
     },
@@ -11469,11 +11548,11 @@
       "inherited": false,
       "source": "system/molecules/RangeSlider/RangeSlider.types.d.ts"
     },
-    "8a99c1f37af98eda": {
+    "b432735a6f656da7": {
       "name": "minValue",
       "type": "number",
       "required": false,
-      "description": "",
+      "description": "Inclusive minimum; step increments are anchored to this value.",
       "inherited": false,
       "source": "system/molecules/RangeSlider/RangeSlider.types.d.ts"
     },
@@ -11485,11 +11564,11 @@
       "inherited": false,
       "source": "system/molecules/RangeSlider/RangeSlider.types.d.ts"
     },
-    "28c0a703b8c97a43": {
+    "a66a0ec8b151f2bc": {
       "name": "step",
       "type": "number",
       "required": false,
-      "description": "",
+      "description": "Positive increment, including fractional values such as 0.1.",
       "inherited": false,
       "source": "system/molecules/RangeSlider/RangeSlider.types.d.ts"
     },
@@ -13248,6 +13327,11 @@
   },
   "supplementalExamples": [
     {
+      "name": "CheckboxAccessibility",
+      "code": "import { useState } from \"react\";\nimport CheckboxWithLabel from \"@manueldev25/ui-launch-native/CheckboxWithLabel\";\n\nexport default function CheckboxAccessibility() {\n  const [accepted, setAccepted] = useState(false);\n  return (\n    <CheckboxWithLabel\n      label=\"Acepto las condiciones\"\n      value={accepted}\n      onValueChange={setAccepted}\n      accessibilityLabel=\"Aceptar las condiciones de reserva\"\n      accessibilityHint=\"Necesario para continuar\"\n      testID=\"booking-terms\"\n    />\n  );\n}",
+      "source": "scripts/examples/CheckboxAccessibility.tsx"
+    },
+    {
       "name": "closable-chip",
       "code": "import ClosableChip from \"@manueldev25/ui-launch-native/ClosableChip\";\n\nexport default function ClosableChipExample() {\n  return (\n    <ClosableChip id=\"filter\" text=\"Filter\" onClose={(id) => console.log(id)} />\n  );\n}",
       "source": "scripts/examples/closable-chip.tsx"
@@ -13256,6 +13340,11 @@
       "name": "otp-input",
       "code": "import OTPInput from \"@manueldev25/ui-launch-native/OTPInput\";\n\nexport default function OTPExample() {\n  return <OTPInput length={6} onComplete={(code) => console.log(code)} />;\n}",
       "source": "scripts/examples/otp-input.tsx"
+    },
+    {
+      "name": "RangeSliderMinimum",
+      "code": "import RangeSlider from \"@manueldev25/ui-launch-native/RangeSlider\";\n\nexport default function RangeSliderMinimum() {\n  return (\n    <RangeSlider\n      minValue={53}\n      maxValue={303}\n      step={5}\n      initialStartValue={83}\n      initialEndValue={203}\n      onValueChange={(start, end) => console.log(start, end)}\n    />\n  );\n}",
+      "source": "scripts/examples/RangeSliderMinimum.tsx"
     },
     {
       "name": "typography-button",

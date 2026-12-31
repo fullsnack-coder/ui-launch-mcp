@@ -20,7 +20,7 @@ import ts from "typescript";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const packageName = "@manueldev25/ui-launch-native";
-const version = "3.1.0";
+const version = "3.1.1";
 const args = process.argv.slice(2);
 const option = (name) =>
   args.includes(name) ? args[args.indexOf(name) + 1] : undefined;
@@ -336,7 +336,7 @@ try {
       getNewLine: () => "\n",
     }),
   );
-  // Use only values from npm 3.1.0, never the newer uncommitted library checkout.
+  // Use only values from npm 3.1.1, never the newer uncommitted library checkout.
   const originalTheme = requirePackage("./system/theme/appTheme.js").default;
   const atlanticTheme = requirePackage(
     "./system/theme/atlanticTheme.js",
@@ -379,11 +379,11 @@ try {
       },
       validatedExamples: examples.length,
       notes: [
-        "The published npm 3.1.0 declarations take precedence over documentation tables labelled 3.0.0; every stored TS/TSX/JSX example was typechecked against the published tarball.",
+        "The published npm 3.1.1 declarations take precedence over documentation tables labelled 3.0.0; every stored TS/TSX/JSX example was typechecked against the published tarball.",
         "93 individual icon imports and category named imports were also typechecked against the published tarball.",
-        "The local library contains unreleased contrast changes; they are intentionally excluded.",
+        "This snapshot includes the published range, checkbox accessibility and theme contrast fixes in npm 3.1.1.",
         "react-native-safe-area-context is required by the documented app setup although it is not a direct package peer; react-native-asset links the bundled fonts.",
-        "Some guides describe API contracts inherited from 3.0.0, compatible with 3.1.0. The old uilaunch.com deployment still references the previous scope; this snapshot uses the checked-out docs.",
+        "Some guides describe API contracts inherited from 3.0.0, compatible with 3.1.1. This snapshot uses checked-out documentation and published package declarations.",
       ],
     },
     components,
