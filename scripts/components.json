@@ -1,0 +1,426 @@
+[
+  {
+    "name": "AvatarSelector",
+    "category": "templates",
+    "route": "AvatarSelector",
+    "select": "default",
+    "expression": "AvatarSelector",
+    "document": "components/templates/avatar-selector",
+    "import": "import AvatarSelector from '@manueldev25/ui-launch-native/AvatarSelector';"
+  },
+  {
+    "name": "Badge",
+    "category": "atoms",
+    "route": "Badge",
+    "select": "default",
+    "expression": "Badge",
+    "document": "components/atoms/badge",
+    "import": "import Badge from '@manueldev25/ui-launch-native/Badge';"
+  },
+  {
+    "name": "BottomSheet",
+    "category": "molecules",
+    "route": "BottomSheet",
+    "select": "default",
+    "expression": "BottomSheet",
+    "document": "components/molecules/bottom-sheet",
+    "import": "import BottomSheet from '@manueldev25/ui-launch-native/BottomSheet';"
+  },
+  {
+    "name": "Box",
+    "category": "atoms",
+    "route": "Box",
+    "select": "default",
+    "expression": "Box",
+    "document": "usage-guide",
+    "import": "import Box from '@manueldev25/ui-launch-native/Box';"
+  },
+  {
+    "name": "BubbleMessage",
+    "category": "organisms",
+    "route": "BubbleMessage",
+    "select": "default",
+    "expression": "BubbleMessage",
+    "document": "components/organisms/bubble-message",
+    "import": "import BubbleMessage from '@manueldev25/ui-launch-native/BubbleMessage';"
+  },
+  {
+    "name": "Button",
+    "category": "atoms",
+    "route": "Button",
+    "select": "default",
+    "expression": "Button",
+    "document": "components/atoms/button",
+    "import": "import Button from '@manueldev25/ui-launch-native/Button';"
+  },
+  {
+    "name": "ButtonSubmit",
+    "category": "molecules",
+    "route": "ButtonSubmit",
+    "select": "default",
+    "expression": "ButtonSubmit",
+    "document": "components/molecules/buttonsubmit",
+    "import": "import ButtonSubmit from '@manueldev25/ui-launch-native/ButtonSubmit';"
+  },
+  {
+    "name": "ButtonWithIcon",
+    "category": "molecules",
+    "route": "ButtonWithIcon",
+    "select": "default",
+    "expression": "ButtonWithIcon",
+    "document": "components/molecules/button-with-icon",
+    "import": "import ButtonWithIcon from '@manueldev25/ui-launch-native/ButtonWithIcon';"
+  },
+  {
+    "name": "Card",
+    "category": "molecules",
+    "route": "Card",
+    "select": "default",
+    "expression": "Card",
+    "document": "components/molecules/card",
+    "import": "import Card from '@manueldev25/ui-launch-native/Card';"
+  },
+  {
+    "name": "CategoryButton",
+    "category": "templates",
+    "route": "CategoryButton",
+    "select": "default",
+    "expression": "CategoryButton",
+    "document": "components/templates/category-button",
+    "import": "import CategoryButton from '@manueldev25/ui-launch-native/CategoryButton';"
+  },
+  {
+    "name": "Checkbox",
+    "category": "atoms",
+    "route": "Checkbox",
+    "select": "default",
+    "expression": "Checkbox",
+    "document": "components/atoms/checkbox",
+    "import": "import Checkbox from '@manueldev25/ui-launch-native/Checkbox';"
+  },
+  {
+    "name": "CheckboxWithLabel",
+    "category": "molecules",
+    "route": "CheckboxWithLabel",
+    "select": "default",
+    "expression": "CheckboxWithLabel",
+    "document": "components/molecules/checkbox-with-label",
+    "import": "import CheckboxWithLabel from '@manueldev25/ui-launch-native/CheckboxWithLabel';"
+  },
+  {
+    "name": "Chip",
+    "category": "atoms",
+    "route": "Chip",
+    "select": "default",
+    "expression": "Chip",
+    "document": "components/atoms/chip",
+    "import": "import Chip from '@manueldev25/ui-launch-native/Chip';"
+  },
+  {
+    "name": "ChipGroup",
+    "category": "atoms",
+    "route": "Chip",
+    "select": "ChipGroup",
+    "expression": "ChipGroup",
+    "document": "components/atoms/chip",
+    "import": "import {ChipGroup} from '@manueldev25/ui-launch-native/Chip';"
+  },
+  {
+    "name": "ClosableChip",
+    "category": "molecules",
+    "route": "ClosableChip",
+    "select": "default",
+    "expression": "ClosableChip",
+    "document": "components/atoms/chip",
+    "import": "import ClosableChip from '@manueldev25/ui-launch-native/ClosableChip';"
+  },
+  {
+    "name": "OTPForm.Screen",
+    "category": "templates",
+    "route": "system/templates/OTPForm",
+    "select": "default.Screen",
+    "expression": "OTPForm.Screen",
+    "document": "components/templates/otpform-screen",
+    "import": "import OTPForm from '@manueldev25/ui-launch-native/system/templates/OTPForm';"
+  },
+  {
+    "name": "OTPForm.Sheet",
+    "category": "templates",
+    "route": "system/templates/OTPForm",
+    "select": "default.Sheet",
+    "expression": "OTPForm.Sheet",
+    "document": "components/templates/otpform-sheet",
+    "import": "import OTPForm from '@manueldev25/ui-launch-native/system/templates/OTPForm';"
+  },
+  {
+    "name": "OTPInput",
+    "category": "organisms",
+    "route": "OTPInput",
+    "select": "default",
+    "expression": "OTPInput",
+    "document": "components/templates/otpform-screen",
+    "import": "import OTPInput from '@manueldev25/ui-launch-native/OTPInput';",
+    "description": "Low-level OTP input verified from npm declarations. No dedicated MDX page exists; see OTPForm.Screen for composition."
+  },
+  {
+    "name": "OfferCard",
+    "category": "templates",
+    "route": "OfferCard",
+    "select": "default",
+    "expression": "OfferCard",
+    "document": "components/templates/offercard",
+    "import": "import OfferCard from '@manueldev25/ui-launch-native/OfferCard';"
+  },
+  {
+    "name": "PlaceCard",
+    "category": "templates",
+    "route": "PlaceCard",
+    "select": "default",
+    "expression": "PlaceCard",
+    "document": "components/templates/placecard",
+    "import": "import PlaceCard from '@manueldev25/ui-launch-native/PlaceCard';"
+  },
+  {
+    "name": "ProductCard",
+    "category": "templates",
+    "route": "ProductCard",
+    "select": "default",
+    "expression": "ProductCard",
+    "document": "components/templates/productcard",
+    "import": "import ProductCard from '@manueldev25/ui-launch-native/ProductCard';"
+  },
+  {
+    "name": "PromotionCard",
+    "category": "templates",
+    "route": "PromotionCard",
+    "select": "default",
+    "expression": "PromotionCard",
+    "document": "components/templates/promotion-card",
+    "import": "import PromotionCard from '@manueldev25/ui-launch-native/PromotionCard';"
+  },
+  {
+    "name": "RadioButton",
+    "category": "atoms",
+    "route": "RadioButton",
+    "select": "default",
+    "expression": "RadioButton",
+    "document": "components/atoms/radiobutton",
+    "import": "import RadioButton from '@manueldev25/ui-launch-native/RadioButton';"
+  },
+  {
+    "name": "RadioButtonStack",
+    "category": "atoms",
+    "route": "RadioButton",
+    "select": "RadioButtonStack",
+    "expression": "RadioButtonStack",
+    "document": "components/atoms/radiobutton",
+    "import": "import {RadioButtonStack} from '@manueldev25/ui-launch-native/RadioButton';"
+  },
+  {
+    "name": "RangeSlider",
+    "category": "molecules",
+    "route": "RangeSlider",
+    "select": "default",
+    "expression": "RangeSlider",
+    "document": "components/molecules/rangeslider",
+    "import": "import RangeSlider from '@manueldev25/ui-launch-native/RangeSlider';"
+  },
+  {
+    "name": "Rotate",
+    "category": "atoms",
+    "route": "Rotate",
+    "select": "default",
+    "expression": "Rotate",
+    "document": "components/atoms/rotate",
+    "import": "import Rotate from '@manueldev25/ui-launch-native/Rotate';"
+  },
+  {
+    "name": "SearchBar",
+    "category": "organisms",
+    "route": "SearchBar",
+    "select": "default",
+    "expression": "SearchBar",
+    "document": "components/organisms/searchbar",
+    "import": "import SearchBar from '@manueldev25/ui-launch-native/SearchBar';"
+  },
+  {
+    "name": "Selector",
+    "category": "molecules",
+    "route": "Selector",
+    "select": "default",
+    "expression": "Selector",
+    "document": "components/molecules/selector",
+    "import": "import Selector from '@manueldev25/ui-launch-native/Selector';"
+  },
+  {
+    "name": "SelectorGroup",
+    "category": "molecules",
+    "route": "Selector",
+    "select": "SelectorGroup",
+    "expression": "SelectorGroup",
+    "document": "components/molecules/selector",
+    "import": "import {SelectorGroup} from '@manueldev25/ui-launch-native/Selector';"
+  },
+  {
+    "name": "Snackbar",
+    "category": "molecules",
+    "route": "Snackbar",
+    "select": "default",
+    "expression": "Snackbar",
+    "document": "components/molecules/snackbar",
+    "import": "import Snackbar from '@manueldev25/ui-launch-native/Snackbar';"
+  },
+  {
+    "name": "Switch",
+    "category": "atoms",
+    "route": "Switch",
+    "select": "default",
+    "expression": "Switch",
+    "document": "components/atoms/switch",
+    "import": "import Switch from '@manueldev25/ui-launch-native/Switch';"
+  },
+  {
+    "name": "SwitchWithLabel",
+    "category": "molecules",
+    "route": "SwitchWithLabel",
+    "select": "default",
+    "expression": "SwitchWithLabel",
+    "document": "components/molecules/Switch-with-label",
+    "import": "import SwitchWithLabel from '@manueldev25/ui-launch-native/SwitchWithLabel';"
+  },
+  {
+    "name": "TabHeader",
+    "category": "organisms",
+    "route": "Tabs",
+    "select": "TabHeader",
+    "expression": "TabHeader",
+    "document": "components/organisms/tabs",
+    "import": "import {TabHeader} from '@manueldev25/ui-launch-native/Tabs';"
+  },
+  {
+    "name": "TabHeaders",
+    "category": "organisms",
+    "route": "Tabs",
+    "select": "TabHeaders",
+    "expression": "TabHeaders",
+    "document": "components/organisms/tabs",
+    "import": "import {TabHeaders} from '@manueldev25/ui-launch-native/Tabs';"
+  },
+  {
+    "name": "TabPanel",
+    "category": "organisms",
+    "route": "Tabs",
+    "select": "TabPanel",
+    "expression": "TabPanel",
+    "document": "components/organisms/tabs",
+    "import": "import {TabPanel} from '@manueldev25/ui-launch-native/Tabs';"
+  },
+  {
+    "name": "TabPanels",
+    "category": "organisms",
+    "route": "Tabs",
+    "select": "TabPanels",
+    "expression": "TabPanels",
+    "document": "components/organisms/tabs",
+    "import": "import {TabPanels} from '@manueldev25/ui-launch-native/Tabs';"
+  },
+  {
+    "name": "Tabs",
+    "category": "organisms",
+    "route": "Tabs",
+    "select": "default",
+    "expression": "Tabs",
+    "document": "components/organisms/tabs",
+    "import": "import Tabs from '@manueldev25/ui-launch-native/Tabs';"
+  },
+  {
+    "name": "TextInput",
+    "category": "atoms",
+    "route": "TextInput",
+    "select": "default",
+    "expression": "TextInput",
+    "document": "components/atoms/textinput",
+    "import": "import TextInput from '@manueldev25/ui-launch-native/TextInput';"
+  },
+  {
+    "name": "TextInputWithIcons",
+    "category": "molecules",
+    "route": "TextInputWithIcons",
+    "select": "default",
+    "expression": "TextInputWithIcons",
+    "document": "components/molecules/textinput-with-icons",
+    "import": "import TextInputWithIcons from '@manueldev25/ui-launch-native/TextInputWithIcons';"
+  },
+  {
+    "name": "ThemeProvider",
+    "category": "theme",
+    "route": "ThemeProvider",
+    "select": "default",
+    "expression": "ThemeProvider",
+    "document": "installation",
+    "import": "import ThemeProvider from '@manueldev25/ui-launch-native/ThemeProvider';"
+  },
+  {
+    "name": "Tooltip",
+    "category": "atoms",
+    "route": "Tooltip",
+    "select": "default",
+    "expression": "Tooltip",
+    "document": "components/atoms/tooltip",
+    "import": "import Tooltip from '@manueldev25/ui-launch-native/Tooltip';"
+  },
+  {
+    "name": "Typography.Body",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Body",
+    "expression": "Typography.Body",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  },
+  {
+    "name": "Typography.Button",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Button",
+    "expression": "Typography.Button",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  },
+  {
+    "name": "Typography.Caption",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Caption",
+    "expression": "Typography.Caption",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  },
+  {
+    "name": "Typography.Display",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Display",
+    "expression": "Typography.Display",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  },
+  {
+    "name": "Typography.Heading",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Heading",
+    "expression": "Typography.Heading",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  },
+  {
+    "name": "Typography.Title",
+    "category": "atoms",
+    "route": "Typography",
+    "select": "default.Title",
+    "expression": "Typography.Title",
+    "document": "theme-and-tokens",
+    "import": "import Typography from '@manueldev25/ui-launch-native/Typography';"
+  }
+]
