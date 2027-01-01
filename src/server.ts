@@ -100,7 +100,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
   const server = new McpServer(
     {
       name: "uilaunch-mcp",
-      version: "1.0.0",
+      version: "1.1.0",
       description:
         "Published UI Launch Native 3.2.0 APIs and verified documentation.",
     },
