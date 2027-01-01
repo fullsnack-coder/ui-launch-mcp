@@ -1,6 +1,6 @@
 # UI Launch Native MCP
 
-Servidor MCP local de consulta para **`@manueldev25/ui-launch-native@3.1.1`**.
+Servidor MCP local de consulta para **`@manueldev25/ui-launch-native@3.2.0`**.
 Permite descubrir componentes, consultar contratos publicados, recuperar ejemplos
 TypeScript verificados y preparar tareas de composición para un agente.
 
@@ -22,7 +22,7 @@ Con Node 24, configura el cliente MCP con este comando (descarga el paquete en l
 }
 ```
 
-Reinicia el cliente tras guardar la configuración. El cliente debe encontrar Node y npx en su PATH; en aplicaciones gráficas puede ser necesario usar la ruta absoluta de npx. Para instalaciones repetibles se fija aquí la versión del servidor. El catálogo incluido corresponde a UI Launch Native 3.1.1 y funciona sin red después de instalar el paquete. Para una instalación global: `npm install -g @manueldev25/uilaunch-mcp@1.0.0` y usa `uilaunch-mcp` como comando.
+Reinicia el cliente tras guardar la configuración. El cliente debe encontrar Node y npx en su PATH; en aplicaciones gráficas puede ser necesario usar la ruta absoluta de npx. Para instalaciones repetibles se fija aquí la versión del servidor. La versión npm 1.0.0 del servidor incluye el catálogo de UI Launch Native 3.1.1; el catálogo del repositorio corresponde a 3.2.0 y funciona sin red después de instalar el paquete. Para una instalación global: `npm install -g @manueldev25/uilaunch-mcp@1.0.0` y usa `uilaunch-mcp` como comando.
 
 ## Desarrollo desde el repositorio
 
@@ -119,6 +119,8 @@ un entrypoint corto `/OTPForm`.
 
 Los iconos admiten `/icons/functional/PlusFilled` y exports nombrados de
 `/icons/functional`; también existen las categorías `informative` y `navigation`.
+En UI Launch Native 3.2.0, importa `useTheme` y `appTheme` como exports nombrados de `@manueldev25/ui-launch-native/theme`. Las rutas individuales `/system/theme/useTheme` y `/system/theme/appTheme` siguen siendo compatibles y son necesarias en 3.1.1.
+
 Las rutas anteriores `/system/...` siguen siendo compatibles. No se afirma que
 los índices se eliminen del bundle por tree shaking: el resultado depende de Metro.
 
@@ -149,10 +151,10 @@ anclados a un mínimo distinto de cero.
 
 ## Fuente de verdad y actualización
 
-El catálogo contiene **47 APIs**, **37 páginas**, **93 iconos** y **80 ejemplos**:
-71 proceden de MDX y nueve son ejemplos mínimos mantenidos en `scripts/examples`.
-Los contratos se extraen de los `.d.ts` del tarball publicado de npm 3.1.1. Se
-verifican los 80 ejemplos, 93 imports individuales/de categoría de iconos y 295
+El catálogo contiene **47 APIs**, **39 páginas**, **93 iconos** y **81 ejemplos**:
+72 proceden de MDX y nueve son ejemplos mínimos mantenidos en `scripts/examples`.
+Los contratos se extraen de los `.d.ts` del tarball publicado de npm 3.2.0. Se
+verifican los 81 ejemplos, 93 imports individuales/de categoría de iconos y 295
 filas de tablas de props (existencia y obligatoriedad).
 
 ```sh
@@ -202,13 +204,13 @@ mantenidos; los datos generados y la configuración local quedan excluidos.
 
 ## Límites y decisiones
 
-- Esta referencia corresponde a **npm 3.1.1**, no al árbol local de la librería
+- Esta referencia del repositorio corresponde a **npm 3.2.0**, no al árbol local de la librería
   de desarrollo; incluye las correcciones de contraste y controles publicadas.
 - Los ejemplos asumen la instalación documentada: peers nativos, plugin de
   Worklets, fonts, GestureHandlerRootView, SafeAreaProvider y ThemeProvider propio.
   Restyle no es necesario. Safe-area-context forma parte del setup aunque no sea
   un peer directo del manifest de la librería.
-- La documentación conserva encabezados de contrato 3.0.0 compatibles con 3.1.1;
+- La documentación conserva encabezados de contrato 3.0.0 compatibles con 3.2.0;
   prevalecen los tipos publicados. No se infieren defaults runtime desde `.d.ts`.
 - OTPInput no tiene una página MDX dedicada. Su API se verifica en npm y su ejemplo
   específico está en `scripts/examples`; se enlaza OTPForm.Screen como composición.

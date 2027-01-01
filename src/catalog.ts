@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import * as z from "zod";
 
-export const version = "3.1.1";
+export const version = "3.2.0";
 export const categories = [
   "atoms",
   "molecules",

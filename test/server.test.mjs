@@ -55,10 +55,10 @@ test("discovers seven precise read-only tools with output schemas", async () => 
 test("reports public npm package, actual peers and exact source integrity", async () => {
   const p = await call("get-package-info");
   assert.equal(p.name, "@manueldev25/ui-launch-native");
-  assert.equal(p.version, "3.1.1");
+  assert.equal(p.version, "3.2.0");
   assert.ok(!("@shopify/restyle" in p.peerDependencies));
   assert.ok(p.provenance.npm.integrity.startsWith("sha512-"));
-  assert.equal(p.provenance.validatedExamples, 80);
+  assert.equal(p.provenance.validatedExamples, 81);
   assert.equal(p.provenance.validatedPropRows, 295);
 });
 
@@ -142,6 +142,11 @@ test("installation and theme docs preserve fonts, native providers and real API 
   assert.match(doc.text, /SafeAreaProvider/);
   const themes = await call("get-documentation", { documentId: "themes" });
   assert.match(themes.text, /setTheme/);
+  assert.ok(
+    themes.text.includes(
+      "import {atlanticTheme, appTheme, useTheme} from '@manueldev25/ui-launch-native/theme';",
+    ),
+  );
   assert.match(themes.text, /theme.*prop initializes/s);
   const search = await call("search-docs", { query: "font", limit: 3 });
   assert.ok(search.results.length);
@@ -151,6 +156,39 @@ test("installation and theme docs preserve fonts, native providers and real API 
     section: 2,
   });
   assert.ok(section.text.length < doc.text.length);
+});
+
+test("documentation preserves verified theme imports and strips MDX imports", async () => {
+  const doc = await call("get-documentation", {
+    documentId: "theme-and-tokens",
+  });
+  const shortImport =
+    "import {appTheme, useTheme} from '@manueldev25/ui-launch-native/theme';";
+  assert.ok(doc.text.includes(shortImport));
+  assert.ok(
+    doc.text.includes(
+      "import ThemeProvider from '@manueldev25/ui-launch-native/ThemeProvider';",
+    ),
+  );
+  assert.match(doc.text, /3\.1\.1 and earlier/);
+  const themes = await call("get-documentation", { documentId: "themes" });
+  const themeImport =
+    "import {atlanticTheme, appTheme, useTheme} from '@manueldev25/ui-launch-native/theme';";
+  assert.ok(themes.text.includes(themeImport));
+  assert.doesNotMatch(themes.text, /import ThemePaletteComparison/);
+  const section = themes.sections.find(
+    (item) => item.title === "Switch themes while the app is running",
+  );
+  assert.ok(section);
+  const selected = await call("get-documentation", {
+    documentId: "themes",
+    section: section.index,
+  });
+  assert.ok(selected.text.includes(themeImport));
+  const resource = await client.readResource({
+    uri: "uilaunch://docs/theme-and-tokens",
+  });
+  assert.ok(resource.contents[0].text.includes(shortImport));
 });
 
 test("unknown components, props, docs, out-of-range examples and path traversal are actionable tool errors", async () => {
@@ -236,12 +274,13 @@ test("composition prompt provides verified code and Atlántico setup without inv
   assert.match(text, /atlanticTheme/);
   assert.match(text, /text=/);
   assert.match(text, /uilaunch:\/\/docs\/installation/);
+  assert.match(text, /useTheme, appTheme/);
   assert.doesNotMatch(text, /@madefordevs1999/);
 });
 
 test("all bundled contracts have core props, clean provenance and examples with current scope", () => {
   assert.equal(catalog.components.length, 47);
-  assert.equal(catalog.documents.length, 37);
+  assert.equal(catalog.documents.length, 39);
   for (const c of catalog.components) {
     assert.ok(c.props.length);
     if (!["Box"].includes(c.name))
@@ -340,7 +379,7 @@ test("exposes direct checkbox accessibility and the published nonzero-minimum ex
       componentName: "CheckboxWithLabel",
       prop,
     });
-    assert.equal(result.version, "3.1.1");
+    assert.equal(result.version, "3.2.0");
     assert.equal(result.props[0].name, prop);
   }
   for (const [name, source] of [
