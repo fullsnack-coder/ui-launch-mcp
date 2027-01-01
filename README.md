@@ -223,3 +223,7 @@ mantenidos; los datos generados y la configuración local quedan excluidos.
   iOS/Android. No se anuncia soporte verificado de Expo o web.
 
 Consulta [la revisión técnica](docs/REVIEW.md) para los hallazgos y la validación.
+
+## Agent kit
+
+[`agent-kit/`](agent-kit/) contains a reusable project `AGENTS.md` template and four task-specific skills for UI, theming, review and testing. They promote MCP discovery and version checks while preserving the consuming app's conventions. Copy and adapt them to your project; merge with existing instructions instead of overwriting them. See the [agent kit guide](agent-kit/README.md) for installation and examples.
