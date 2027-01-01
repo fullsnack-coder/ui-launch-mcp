@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+import { realpathSync } from "node:fs";
 import {
   McpServer,
   ResourceTemplate,
@@ -570,7 +572,7 @@ export function createServer(catalog: Catalog = loadCatalog()): McpServer {
 
 if (
   process.argv[1] &&
-  import.meta.url === pathToFileURL(resolve(process.argv[1])).href
+  import.meta.url === pathToFileURL(realpathSync(resolve(process.argv[1]))).href
 ) {
   // All protocol traffic belongs to stdout; diagnostics belong to stderr.
   const catalog = loadCatalog();
