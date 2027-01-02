@@ -136,7 +136,7 @@ test("returns examples with valid ButtonSubmit text and grouped icon imports", a
 
 test("installation and theme docs preserve fonts, native providers and real API limitations", async () => {
   const doc = await call("get-documentation", { documentId: "installation" });
-  assert.match(doc.text, /@manueldev25\/ui-launch-native@3\.1\.0/);
+  assert.match(doc.text, /@manueldev25\/ui-launch-native@3\.2\.0/);
   assert.match(doc.text, /react-native-worklets\/plugin/);
   assert.match(doc.text, /react-native-asset/);
   assert.match(doc.text, /SafeAreaProvider/);

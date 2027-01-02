@@ -16,13 +16,13 @@ Con Node 24, configura el cliente MCP con este comando (descarga el paquete en l
   "mcpServers": {
     "uilaunch-native": {
       "command": "npx",
-      "args": ["--yes", "@manueldev25/uilaunch-mcp@1.1.0"]
+      "args": ["--yes", "@manueldev25/uilaunch-mcp@1.1.1"]
     }
   }
 }
 ```
 
-Reinicia el cliente tras guardar la configuración. El cliente debe encontrar Node y npx en su PATH; en aplicaciones gráficas puede ser necesario usar la ruta absoluta de npx. Para instalaciones repetibles se fija aquí la versión del servidor. El servidor 1.1.0 incluye el catálogo de UI Launch Native 3.2.0 y funciona sin red después de instalar el paquete. Para una instalación global: `npm install -g @manueldev25/uilaunch-mcp@1.1.0` y usa `uilaunch-mcp` como comando.
+Reinicia el cliente tras guardar la configuración. El cliente debe encontrar Node y npx en su PATH; en aplicaciones gráficas puede ser necesario usar la ruta absoluta de npx. Para instalaciones repetibles se fija aquí la versión del servidor. El servidor 1.1.1 incluye el catálogo de UI Launch Native 3.2.0 y funciona sin red después de instalar el paquete. Para una instalación global: `npm install -g @manueldev25/uilaunch-mcp@1.1.1` y usa `uilaunch-mcp` como comando.
 
 ## Desarrollo desde el repositorio
 

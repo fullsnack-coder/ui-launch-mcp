@@ -1,6 +1,6 @@
 {
   "name": "@manueldev25/uilaunch-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Offline MCP reference server for UI Launch Native 3.2.0: published APIs, granular imports and verified examples.",
   "main": "dist/server.js",
   "scripts": {
