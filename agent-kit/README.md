@@ -19,3 +19,38 @@ This directory contains reusable instructions for a consuming React Native proje
 4. Ask the agent to use the MCP and a relevant skill, for example: “Use `$uilaunch-ui` and the UI Launch MCP to implement this screen from the attached reference; preserve the app's navigation and theme.” For review, use `$uilaunch-review`; for theme changes use `$uilaunch-theming`; for testing use `$uilaunch-testing`.
 
 The server 1.1.0 catalog targets **UI Launch Native 3.2.0**. Compare it with the installed library; verify discrepancies against installed types/exports and updated documentation. The MCP does not generate UI or run an AI model. Screens and native behavior still need app-level validation.
+
+## OpenCode
+
+Check your version with `opencode --version`. Merge the following into `opencode.json` at your project root, preserving any existing settings. For **OpenCode v1** (including 1.19.5):
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "uilaunch-native": {
+      "type": "local",
+      "command": ["npx", "--yes", "@manueldev25/uilaunch-mcp@1.1.0"],
+      "enabled": true
+    }
+  }
+}
+```
+
+For **OpenCode v2**, server definitions are nested under `mcp.servers`:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "uilaunch-native": {
+        "type": "local",
+        "command": ["npx", "--yes", "@manueldev25/uilaunch-mcp@1.1.0"]
+      }
+    }
+  }
+}
+```
+
+Run `opencode mcp list` from the project and check that `uilaunch-native` is connected. OpenCode must have Node 24 and `npx` on its PATH. Ask the agent to call `get-package-info` and verify that it reports UI Launch Native 3.2.0. If a server is unavailable, check the Node version, PATH and the relevant [OpenCode MCP configuration](https://opencode.ai/docs/mcp-servers/); v2 configuration differs from [v1](https://opencode.ai/docs/migrate-v1/).
